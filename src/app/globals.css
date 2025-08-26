@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Times New Roman', Times, serif;
+  font-size: medium;
+ 
+}
+
+.title{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: xx-large;
+  margin: 20px;
+}
+
+.subtitle{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: larger;
+  margin: 20px;
+}
+
+header{
+  background-color: rgba(9, 9, 110, 0.849);
+}
+
+.titulo{
+  font-size: xx-large;
+  margin-left: 60px;
+}
+
+ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  list-style: none;
+  margin-right: 70px;
+  font-size: x-large;
+}
+
+.grandeCorpo{
+  display: flex;
+  justify-content: center;
+}
+
+.sec{
+  background-color: rgba(151, 151, 151, 0.245);
+  margin-top: 40px;
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.secsuites{
+  background-color: rgba(151, 151, 151, 0.245);
+  margin-top: 40px;
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.textsuites{
+  font-size: medium;
+}
+
+.corposuites{
+  display: flex;
+  justify-content: center;
+}
+
+.secbasico{
+  background-color: rgba(151, 151, 151, 0.245);
+  margin-top: 40px;
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.textbasico{
+  font-size: medium;
+}
+
+.corpobasico{
+  display: flex;
+  justify-content: center;
+}
+
+.sobreTitle{
+  font-size: x-large;
+}
+
+.titlee{
+  color: white;
+}
+
+a{
+  color: white;
+}
+
+footer{
+  background-color: rgba(9, 9, 110, 0.849);
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  color: white;
+  height: 35px;
+}
